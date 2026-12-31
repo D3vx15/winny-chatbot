@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💬 Winny the Chatbot
+# Winny the Chatbot
 
 **A small desktop chatbot built with Python, PyQt5 and NLTK.**
 
@@ -10,27 +10,27 @@
 
 <img src="assets/welcome.png" alt="The chatbot window with its welcome message" width="460">
 
-[Outputs](#-outputs) · [Get started](#-get-started) · [How it works](#-how-it-works) · [Demo video](AI%20DEMO%20PROJECT.mp4)
+[Outputs](#outputs) · [Get started](#get-started) · [How it works](#how-it-works) · [Demo video](AI%20DEMO%20PROJECT.mp4)
 
 </div>
 
 ---
 
-## 📖 About
+## About
 
 Winny is a beginner-friendly chatbot with its own desktop window. Type a message, press **Submit**, and the reply appears at the top.
 
 It is **rule-based**: it compares your message with a list of patterns and answers with a matching reply. That makes it a simple way to see how early chatbots worked, and easy to extend with your own replies.
 
-## ✨ Features
+## Features
 
-- 🖥️ Simple desktop window made with PyQt5
-- 🙋 Greets you by name
-- 🎲 Varies its replies to greetings
-- 🧩 All replies sit in one easy-to-edit list
-- 🔌 Runs offline once installed
+- Simple desktop window made with PyQt5
+- Greets you by name
+- Varies its replies to greetings
+- All replies sit in one easy-to-edit list
+- Runs offline once installed
 
-## 📸 Outputs
+## Outputs
 
 | You type | Winny replies |
 |---|---|
@@ -63,7 +63,7 @@ It is **rule-based**: it compares your message with a list of patterns and answe
 
 </details>
 
-## 🚀 Get started
+## Get started
 
 You need [Python 3](https://www.python.org/downloads/).
 
@@ -84,7 +84,7 @@ python "New ChatBot.py"
 > [!NOTE]
 > `Requirements.txt` lists the imports the project uses. It is not a pip requirements file, so use the command in step 2.
 
-## 🧠 How it works
+## How it works
 
 ```mermaid
 flowchart LR
@@ -105,7 +105,7 @@ Each rule is a pattern plus one or more replies. `%1` is filled in with whatever
 
 To teach Winny something new, add another rule like this to the `pairs` list in `New ChatBot.py`.
 
-## 📁 What's inside
+## What's inside
 
 | File | What it is |
 |---|---|
@@ -116,7 +116,7 @@ To teach Winny something new, add another rule like this to the `pairs` list in 
 | `Readme.docx` | The original project write-up |
 | `assets/` | Screenshots for this page |
 
-## 🗺️ Limits and ideas
+## Limits and ideas
 
 Winny currently knows five kinds of message, and anything else gets a blank reply. The longer-term goals for the project are:
 
@@ -125,6 +125,6 @@ Winny currently knows five kinds of message, and anything else gets a blank repl
 - [ ] More natural language understanding
 - [ ] Versions for websites and messaging apps
 
-## 👤 Author
+## Author
 
 **M. Mujtaba Ali** · [Read the project article on LinkedIn](https://www.linkedin.com/pulse/meet-mmujtaba-alis-chatbot-your-go-smart-solutions-mujtaba-ali/?published=t)
